@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "十五至十八阶均无可行格，窗口临界点不强制双分支。",
+      "clause": "source-claim",
+      "conclusion": "半径四无可行项，六仅十一阶，八覆盖十至十三阶，十覆盖十至十四阶。",
+      "definitions": "胜方在非开局且窗口外的回合须有两个不同的合格选择。",
+      "dependencies": "按胜负轮次递归检查，表二同时包含肯定格和否定格。",
+      "hypotheses": "深度零和一免除分支要求，末段按给定深度阈值免除。",
+      "nonvacuity": "十阶半径八及十一阶半径六是可行的具体测试。",
+      "quantifiers": "九个循环阶和四个指定半径交叉给出三十六个格子。",
+      "scope_and_credit": "第七至八页的结论只适用于列举的四个半径和九个阶数。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "151657f7838f936e3543bb9008a64e27a6ade8e7f40bad43a319b2bfea6b2d34",
+  "repository": "lean4human/L4H-20261214-125423-F2A1-GordonGameCyclicBranchingWindowGrid",
+  "reviewer_operation": "site-review-6Rw_yvcP80YNN_xTQAqcR1GaimG6h5agj-RIaXxskn4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "九个循环阶和四个指定半径交叉给出三十六个格子。胜方在非开局且窗口外的回合须有两个不同的合格选择。深度零和一免除分支要求，末段按给定深度阈值免除。半径四无可行项，六仅十一阶，八覆盖十至十三阶，十覆盖十至十四阶。十五至十八阶均无可行格，窗口临界点不强制双分支。十阶半径八及十一阶半径六是可行的具体测试。按胜负轮次递归检查，表二同时包含肯定格和否定格。第七至八页的结论只适用于列举的四个半径和九个阶数。",
+  "source_digest": "9672300eef6b222babc39b82daf1bde562c32920f3611aee98e2f807b1c30828",
+  "target_id": "proposition"
+}
