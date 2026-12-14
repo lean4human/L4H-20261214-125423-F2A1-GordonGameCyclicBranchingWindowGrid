@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F2A1-GordonGameCyclicBranchingWindowGrid",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7b05416353630909afb6e51626c704abd5f24f297b5e1434dc4e953efa20629e",
+      "source": {
+        "revision": "fc20492754df96e2b1f00964fdadb1aea44a3e19",
+        "path": "README.md",
+        "sha256": "9672300eef6b222babc39b82daf1bde562c32920f3611aee98e2f807b1c30828",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, branching requirement and Table 2 on page 8",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "For cyclic orders $10$ through $18$, among radii $4,6,8,10$ the feasible branching requirements are radius $6$ at order $11$, radius $8$ at orders $10$ through $13$, and radius $10$ at orders $10$ through $14$. A feasible strategy keeps at least two distinct winning continuations on the winner's turns after the first exchange and before its final window.",
+          "title": "Branching requirements for winning strategies in small cyclic Gordon games",
+          "value": "This freezes every cell of the published grid with the opening and end window stated explicitly."
+        },
+        "zh": {
+          "statement": "对 $10$ 至 $18$ 阶循环群，在 $4,6,8,10$ 这四个半径中，可行的情形是半径 $6$ 的 $11$ 阶、半径 $8$ 的 $10$ 至 $13$ 阶，以及半径 $10$ 的 $10$ 至 $14$ 阶。可行策略须在首次交锋后、末段窗口前的胜方回合保留至少两个不同的必胜续行。",
+          "title": "小阶循环 Gordon 游戏必胜策略的分支条件",
+          "value": "这条命题明定开局与末段窗口，并冻结原表的全部格子。"
+        }
+      }
+    }
+  }
 }
