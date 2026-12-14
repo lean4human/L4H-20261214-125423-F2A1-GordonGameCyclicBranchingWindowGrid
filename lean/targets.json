@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7b05416353630909afb6e51626c704abd5f24f297b5e1434dc4e953efa20629e",
-      "source": {
-        "revision": "fc20492754df96e2b1f00964fdadb1aea44a3e19",
-        "path": "README.md",
-        "sha256": "9672300eef6b222babc39b82daf1bde562c32920f3611aee98e2f807b1c30828",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 7, Section 5.2, branching requirement and Table 2 on page 8",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "For cyclic orders $10$ through $18$, among radii $4,6,8,10$ the feasible branching requirements are radius $6$ at order $11$, radius $8$ at orders $10$ through $13$, and radius $10$ at orders $10$ through $14$. A feasible strategy keeps at least two distinct winning continuations on the winner's turns after the first exchange and before its final window.",
@@ -35,7 +23,43 @@
           "title": "小阶循环 Gordon 游戏必胜策略的分支条件",
           "value": "这条命题明定开局与末段窗口，并冻结原表的全部格子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "For cyclic orders $10$ through $18$, among radii $4,6,8,10$ the feasible branching requirements are radius $6$ at order $11$, radius $8$ at orders $10$ through $13$, and radius $10$ at orders $10$ through $14$. A feasible strategy keeps at least two distinct winning continuations on the winner's turns after the first exchange and before its final window.",
+          "correspondence": "This freezes every cell of the published grid with the opening and end window stated explicitly.",
+          "definitions": "An alternating recurrence quantifies all legal opposing continuations and requires two distinct successful options on the specified winning turns.",
+          "hypotheses": "The two moves with current depths zero and one constitute the opening. A radius $R$ exempts winner turns at current depth $k$ with $k+R\\ge n-1$.",
+          "reviewer": "site-review-6Rw_yvcP80YNN_xTQAqcR1GaimG6h5agj-RIaXxskn4",
+          "scope": "Page 7, Section 5.2, branching requirement and Table 2 on page 8",
+          "source_statement": "radius"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "5b8a51ab701df01d875a1840f2b027f79c9bdc611346b214ac8e7b0d4780cb7d",
+          "owner_pull_request": 1,
+          "proposal_sha256": "151657f7838f936e3543bb9008a64e27a6ade8e7f40bad43a319b2bfea6b2d34"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-fc20492754df96e2b1f00964fdadb1aea44a3e19",
+        "reviewer": "site-review-6Rw_yvcP80YNN_xTQAqcR1GaimG6h5agj-RIaXxskn4",
+        "source_sha256": "9672300eef6b222babc39b82daf1bde562c32920f3611aee98e2f807b1c30828",
+        "target_digest": "7b05416353630909afb6e51626c704abd5f24f297b5e1434dc4e953efa20629e"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, branching requirement and Table 2 on page 8",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "fc20492754df96e2b1f00964fdadb1aea44a3e19",
+        "sha256": "9672300eef6b222babc39b82daf1bde562c32920f3611aee98e2f807b1c30828"
+      },
+      "state": "ready",
+      "target_digest": "7b05416353630909afb6e51626c704abd5f24f297b5e1434dc4e953efa20629e"
     }
   }
 }
